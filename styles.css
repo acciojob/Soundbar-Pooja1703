@@ -1,1 +1,41 @@
-/*  your css code here. If applicable */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #a164df;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn,
+.stop {
+    background-color: rebeccapurple;
+    color: white;
+    border: none;
+    padding: 24px 48px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover,
+.stop:hover {
+    opacity: 0.8;
+}
+
+.stop {
+    background-color: #4b2382;
+}
